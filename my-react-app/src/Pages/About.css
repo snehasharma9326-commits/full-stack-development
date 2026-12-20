@@ -1,0 +1,51 @@
+
+.about-container {
+  min-height: 100vh;
+  width: 100%;
+  padding: 50px 30px;
+  background: #f5f5f5;
+  text-align: center;
+}
+
+.about-container h1 {
+  font-size: 36px;
+  color: #222;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.about-container p {
+  font-size: 17px;
+  color: #555;
+  line-height: 1.8;
+  max-width: 850px;
+  margin: 0 auto 20px;
+}
+
+.about-container h2 {
+  font-size: 25px;
+  color: #2879d0;
+  margin: 30px 0 15px;
+}
+
+.about-container ul {
+  display: inline-block;
+  text-align: left;
+  line-height: 2;
+  font-size: 16px;
+  color: #444;
+}
+
+.about-container li {
+  padding-left: 8px;
+}
+
+@media (max-width: 600px) {
+  .about-container {
+    padding: 30px 15px;
+  }
+
+  .about-container h1 {
+    font-size: 28px;
+  }
+}

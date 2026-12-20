@@ -1,0 +1,40 @@
+
+.navbar {
+  width: 100%;
+  min-height: 65px;
+  background-color: #ffcaca;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.navbar h2 {
+  font-size: 21px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  font-size: 15px;
+}
+
+.nav-links a:hover {
+  color: #2879d0;
+}
+
+@media (max-width: 500px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+}
