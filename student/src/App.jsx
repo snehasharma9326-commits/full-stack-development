@@ -107,7 +107,7 @@ const App = () => {
   const [students, setStudents] = useState(initialStudents)
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/full-stack-development">
       <div className="min-h-screen bg-slate-100">
 
         <Navbar />
